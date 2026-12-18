@@ -58,7 +58,7 @@ export default function Home() {
               },
               "areaServed": "المملكة العربية السعودية",
               "description": "خدمات تأسيس وتركيب إنترنت زين 5G والألياف البصرية للمنازل في مدينة الرياض وكافة أنحاء السعودية بأفضل العروض لتجربة تصفح أسرع.",
-              "url": 'https://example.com',
+              "url": 'https://www.xn-----ctdcm0aqck5plajre8a.com',
               "hasOfferCatalog": {
                 "@type": "OfferCatalog",
                 "name": "باقات زين المتاحة",
@@ -71,7 +71,7 @@ export default function Home() {
                   },
                   "price": pkg.price,
                   "priceCurrency": "SAR",
-                  "url": 'https://example.com'
+                  "url": 'https://www.xn-----ctdcm0aqck5plajre8a.com'
                 }))
               }
             })
