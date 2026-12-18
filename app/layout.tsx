@@ -10,7 +10,6 @@ const cairo = Cairo({
   display: 'swap',
 });
 
-// The base APP_URL can be used for canonical links
 const baseUrl = 'https://www.xn-----ctdcm0aqck5plajre8a.com';
 
 export const viewport = {
